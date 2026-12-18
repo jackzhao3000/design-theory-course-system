@@ -3,13 +3,13 @@
 > 目标：让 lesson03–lesson08 可半自动/自动转化为正式PPT。
 
 ## Workflow-0：输入清单
-- `lessonXX/page-script.md`
-- `lessonXX/narration.md`
-- `lessonXX/prompts.md`
-- `course-freeze-v1.md`
-- `course-rhythm-system.md`
-- `shared/design-system.md`（或 `course-system/shared/design-system.md`）
-- `shared/visual-system.md`（或 `course-system/shared/visual-system.md`）
+- `src/lessonXX/page-script.md`
+- `src/lessonXX/narration.md`
+- `src/lessonXX/prompts.md`
+- `docs/course-freeze-v1.md`
+- `docs/course-rhythm-system.md`
+- `src/course-system/shared/design-system.md`
+- `src/course-system/shared/visual-system.md`
 
 ---
 

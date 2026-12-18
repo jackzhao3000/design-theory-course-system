@@ -1,7 +1,7 @@
 # 《设计概论》第2课 PPT 渲染任务书｜lesson02-render-task
 
 > 任务目标：正式开始渲染 Lesson02 正式PPT，并可直接进入自动化流水线。  
-> 约束来源：`page-script.md` / `narration.md` / `prompts.md` / `design-system.md` / `visual-system.md` / `course-freeze-v1.md`
+> 约束来源：`src/lesson02/page-script.md` / `src/lesson02/narration.md` / `src/lesson02/prompts.md` / `src/course-system/shared/design-system.md` / `src/course-system/shared/visual-system.md` / `docs/course-freeze-v1.md`
 
 ## 0. 渲染总控参数（冻结）
 - 画布：16:9，1920×1080

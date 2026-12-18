@@ -4,7 +4,7 @@
 > 页数锁定：44页（L02-01 ~ L02-44）
 
 ## 全局规则（生产前置）
-- 依据：`lesson02/page-script.md`、`lesson02/narration.md`、`lesson02/prompts.md`、`design-system.md`、`visual-system.md`、`render-system.md`、`ppt-render-workflow.md`、`course-freeze-v1.md`
+- 依据：`src/lesson02/page-script.md`、`src/lesson02/narration.md`、`src/lesson02/prompts.md`、`src/course-system/shared/design-system.md`、`src/course-system/shared/visual-system.md`、`docs/render-system.md`、`docs/ppt-render-workflow.md`、`docs/course-freeze-v1.md`
 - 画布：16:9 / 1920×1080；深色背景；正文≤6行；每页1结论+1证据+1互动。
 - 标题层级：H1（章节/结论）H2（主题）H3（执行点）Body（解释）Caption（注释）。
 
@@ -61,7 +61,7 @@
 
 ## 备注讲稿嵌入统一规则（生产执行）
 - 每页 Notes 固定字段：`Opening / Evidence / Interaction / Closing`
-- 从 `lesson02/narration.md` 按页映射：
+- 从 `src/lesson02/narration.md` 按页映射：
   - 01–04 开场段
   - 05–30 教材线段
   - 31–38 文明线段

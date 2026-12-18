@@ -2293,9 +2293,9 @@ async function writePlanFiles() {
   ].join("\n");
   const sourceNotes = [
     "来源1：教材《设计概论》叶芳 吕杰锋 PDF 扫描版，绪论与第一章，教材003—036页，PDF 007—040页。",
-    "来源2：教材 OCR 文本，文件 work/design-intro-ocr.txt，用于辅助核对措辞与页码。",
-    "来源3：course-system/7-lesson-scripts/current-sources.md，用于连接 WDO 定义、可持续与 AI 风险等当下内容。",
-    "来源4：work/pdf-pages-all 中教材图页，旋正后作为局部裁切图片来源。",
+    "来源2：教材 OCR 文本，文件 tmp/work/design-intro-ocr.txt，用于辅助核对措辞与页码。",
+    "来源3：src/course-system/7-lesson-scripts/current-sources.md，用于连接 WDO 定义、可持续与 AI 风险等当下内容。",
+    "来源4：tmp/work/pdf-pages-all 中教材图页，旋正后作为局部裁切图片来源。",
   ].join("\n");
   await fs.writeFile(path.join(TMP_DIR, "slide-plan.txt"), slidePlan, "utf8");
   await fs.writeFile(path.join(TMP_DIR, "source-notes.txt"), sourceNotes, "utf8");
